@@ -12,18 +12,18 @@ export default defineConfig({
     site: site,
     trailingSlash: "never",
     vite: {
-        plugins: [tailwindcss()],
+        plugins: [tailwindcss()]
     },
     prefetch: {
-        prefetchAll: true,
+        prefetchAll: true
     },
     integrations: [
-        compressor({gzip: false, brotli: true, zstd: false}),
+        compressor({ gzip: false, brotli: true, zstd: false }),
         sitemap({
             filter: (page) =>
                 !page.startsWith(`${site}/o-mnie/content/`) &&
                 !page.startsWith(`${site}/uslugi/content/`) &&
-                !page.startsWith(`${site}/blog/content`),
+                !page.startsWith(`${site}/blog/content`)
         })
-    ],
+    ]
 });

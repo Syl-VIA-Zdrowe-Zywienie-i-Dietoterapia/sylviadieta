@@ -53,7 +53,7 @@ Delikatnie. Powoli. Bez presji.
 Zaczęła mówić o szkole.
 
 O tym, że nigdy nie była szczególnie lubiana.
-Piątkowa uczennica. Słyszała za plecami: *kujonka*.
+Piątkowa uczennica. Słyszała za plecami: _kujonka_.
 
 Czasem wystarczył jeden komentarz.
 Jedno krzywe spojrzenie.

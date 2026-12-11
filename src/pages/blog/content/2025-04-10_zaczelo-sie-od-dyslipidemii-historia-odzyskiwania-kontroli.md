@@ -7,11 +7,33 @@ reading_time: "3 min"
 language: "pl"
 slug: "zaczelo-sie-od-dyslipidemii-historia-odzyskiwania-kontroli"
 published: false
-keywords: [psychodietetyka, dyslipidemia, otyłość, jedzenie emocjonalne, napady objadania, zmiana nawyków, relacja z jedzeniem, dietetyka kliniczna]
+keywords:
+    [
+        psychodietetyka,
+        dyslipidemia,
+        otyłość,
+        jedzenie emocjonalne,
+        napady objadania,
+        zmiana nawyków,
+        relacja z jedzeniem,
+        dietetyka kliniczna
+    ]
 images: []
 social_sharing_description: "Historia pacjentki, która mimo starań nie mogła schudnąć — aż odkryłyśmy, że klucz leży nie tylko w diecie, ale w emocjach i relacji z jedzeniem."
 description: "Storytellingowa historia z gabinetu psychodietetyka o pacjentce z dyslipidemią i otyłością, która dzięki pracy psychodietetycznej odzyskała kontrolę nad jedzeniem i zdrowiem."
-tags: [dyslipidemia, otyłość, choroba otłuszczeniowa wątroby, nadciśnienie, jedzenie emocjonalne, napady objadania, psychodietetyka, relacja z jedzeniem, zmiana nawyków, świadomość jedzenia]
+tags:
+    [
+        dyslipidemia,
+        otyłość,
+        choroba otłuszczeniowa wątroby,
+        nadciśnienie,
+        jedzenie emocjonalne,
+        napady objadania,
+        psychodietetyka,
+        relacja z jedzeniem,
+        zmiana nawyków,
+        świadomość jedzenia
+    ]
 date: 2025-04-10
 ---
 

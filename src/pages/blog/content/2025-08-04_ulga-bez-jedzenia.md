@@ -27,7 +27,7 @@ Ale dlatego, że brakuje **zasobów**.
 ## Samoregulacja — umiejętność, której można się nauczyć
 
 Psychologia mówi o samoregulacji — to zdolność radzenia sobie z emocjami, napięciem, stresem.
-Nie jest to coś, co *„ma się albo nie”*.
+Nie jest to coś, co _„ma się albo nie”_.
 To umiejętność, którą można rozwijać. Ale nie dzieje się to z dnia na dzień.
 
 Ogromnym krokiem jest samo uświadomienie sobie, że nie chodzi tylko o **co jem**, ale też **dlaczego jem**.

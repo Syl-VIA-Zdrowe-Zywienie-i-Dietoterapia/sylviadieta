@@ -17,7 +17,7 @@ date: 2025-07-27
 
 # Który to już poniedziałek?
 
-Znasz to uczucie? Przez kilka dni jesteś zdyscyplinowana. Czujesz, że w końcu masz kontrolę. Potem przychodzi moment, w którym zjesz coś „poza planem”.  W głowie pojawia się myśl: **„Zawaliłam, znów mi się nie uda.”**
+Znasz to uczucie? Przez kilka dni jesteś zdyscyplinowana. Czujesz, że w końcu masz kontrolę. Potem przychodzi moment, w którym zjesz coś „poza planem”. W głowie pojawia się myśl: **„Zawaliłam, znów mi się nie uda.”**
 
 Wyrzuty sumienia rosną, a wraz z nimi frustracja.
 Łatwo wtedy odpuścić, zjeść więcej, a potem obiecać sobie: **„od poniedziałku zacznę od nowa.”**
@@ -26,9 +26,9 @@ I tak w kółko…
 
 ## To nie Ty zawalasz
 
-To nie Ty zawalasz.  To podejście jest zbyt surowe.  Presja, że musisz być idealna, sprawia, że każde potknięcie wygląda jak porażka.
+To nie Ty zawalasz. To podejście jest zbyt surowe. Presja, że musisz być idealna, sprawia, że każde potknięcie wygląda jak porażka.
 
-A przecież życie rzadko bywa idealne.  Odchudzanie nie wymaga perfekcji — wymaga konsekwencji.  Nie trzeba być na 100% idealnym, żeby widzieć efekty.
+A przecież życie rzadko bywa idealne. Odchudzanie nie wymaga perfekcji — wymaga konsekwencji. Nie trzeba być na 100% idealnym, żeby widzieć efekty.
 
 ## Zacznij od kolejnego posiłku
 
@@ -42,4 +42,4 @@ Zacznij… od kolejnego posiłku.
 
 Zamiast myśleć: **„muszę trzymać dietę”**, pomyśl: **„chcę lepiej dbać o siebie, krok po kroku.”**
 
-Bo jeśli będziesz łagodniejsza dla siebie, nie wpadniesz w skrajności.  I to właśnie wtedy zaczną się prawdziwe zmiany.
+Bo jeśli będziesz łagodniejsza dla siebie, nie wpadniesz w skrajności. I to właśnie wtedy zaczną się prawdziwe zmiany.

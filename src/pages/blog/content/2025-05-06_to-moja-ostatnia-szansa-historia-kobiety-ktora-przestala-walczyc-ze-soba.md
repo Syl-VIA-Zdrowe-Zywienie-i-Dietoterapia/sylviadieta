@@ -7,11 +7,33 @@ reading_time: "3 min"
 language: "pl"
 slug: "to-moja-ostatnia-szansa-historia-kobiety-ktora-przestala-walczyc-ze-soba"
 published: false
-keywords: [psychodietetyka, odchudzanie, perfekcjonizm, stres a jedzenie, jedzenie emocjonalne, zmiana nawyków, relacja z jedzeniem, napady objadania]
+keywords:
+    [
+        psychodietetyka,
+        odchudzanie,
+        perfekcjonizm,
+        stres a jedzenie,
+        jedzenie emocjonalne,
+        zmiana nawyków,
+        relacja z jedzeniem,
+        napady objadania
+    ]
 images: []
 social_sharing_description: "Powiedziała: „To moja ostatnia szansa”. Ta historia pokazuje, dlaczego zmiana relacji z jedzeniem zaczyna się nie od diety, ale od zatrzymania."
 description: "Historia pacjentki, która osiągnęła sukces zawodowy, ale zmagała się z jedzeniem emocjonalnym. Dzięki pracy psychodietetycznej odzyskała spokój i zaczęła dbać o siebie bez presji."
-tags: [jedzenie emocjonalne, stres, perfekcjonizm, odchudzanie, relacja z jedzeniem, psychodietetyka, zmiana nawyków, uważność, regulacja emocji, nawyki żywieniowe]
+tags:
+    [
+        jedzenie emocjonalne,
+        stres,
+        perfekcjonizm,
+        odchudzanie,
+        relacja z jedzeniem,
+        psychodietetyka,
+        zmiana nawyków,
+        uważność,
+        regulacja emocji,
+        nawyki żywieniowe
+    ]
 date: 2025-05-06
 ---
 
@@ -27,10 +49,10 @@ Już na pierwszej konsultacji zobaczyłam kobietę skrajnie zmęczoną. Nie tylk
 
 W rozmowie często powtarzała:
 
-* muszę
-* powinnam
-* nie wypada
-* trzeba
+- muszę
+- powinnam
+- nie wypada
+- trzeba
 
 Odpoczynek? „Szkoda czasu.”
 Jedzenie? „Jak się uda.”

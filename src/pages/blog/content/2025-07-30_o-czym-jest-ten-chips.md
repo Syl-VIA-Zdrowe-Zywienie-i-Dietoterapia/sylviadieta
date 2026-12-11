@@ -29,7 +29,7 @@ Już miała otworzyć, gdy coś ją zatrzymało.
 Może słowa psychodietetyka?
 A może ten cichy głos w środku, który zaczęła odzyskiwać:
 
-*„O czym to jest? Czego ja teraz naprawdę potrzebuję?”*
+_„O czym to jest? Czego ja teraz naprawdę potrzebuję?”_
 
 Usiadła. Wzięła kilka głębszych oddechów.
 

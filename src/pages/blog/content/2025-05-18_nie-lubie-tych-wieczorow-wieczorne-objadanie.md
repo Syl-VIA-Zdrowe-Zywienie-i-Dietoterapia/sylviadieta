@@ -17,7 +17,7 @@ date: 2025-05-18
 
 # Nie lubię tych wieczorów…
 
-„Nie lubię tych wieczorów…” — powiedziała Promienna na jednej z pierwszych wizyt.  Promienna niedługo kończy 40 lat. Jest mamą, żoną. Rodzina jest dla niej bardzo ważna. Praca? Wymagająca. Spędza w niej większość dnia. Jest dokładna, rzetelna.
+„Nie lubię tych wieczorów…” — powiedziała Promienna na jednej z pierwszych wizyt. Promienna niedługo kończy 40 lat. Jest mamą, żoną. Rodzina jest dla niej bardzo ważna. Praca? Wymagająca. Spędza w niej większość dnia. Jest dokładna, rzetelna.
 
 W domu wszystko dopięte na ostatni guzik.
 
@@ -92,4 +92,4 @@ Ale teraz czuje, że to ona przejmuje kontrolę.
 
 Nie jedzenie.
 
-A Ty?  Co kryje się za Twoimi wieczorami? Czy potrafisz być dla siebie ważna — tak jak jesteś ważna dla innych?
+A Ty? Co kryje się za Twoimi wieczorami? Czy potrafisz być dla siebie ważna — tak jak jesteś ważna dla innych?

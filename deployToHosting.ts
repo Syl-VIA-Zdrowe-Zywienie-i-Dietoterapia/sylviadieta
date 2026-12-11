@@ -8,7 +8,7 @@ async function deployToHosting() {
         password: process.env.FTP_PASSWORD!,
         "local-dir": "./dist/",
         "server-dir": "/domains/sylwia32.ayz.pl/public_html/",
-        timeout: 20000,
+        timeout: 20000
         // "dangerous-clean-slate": true,
         // "dry-run": true,
         // "log-level": "verbose",

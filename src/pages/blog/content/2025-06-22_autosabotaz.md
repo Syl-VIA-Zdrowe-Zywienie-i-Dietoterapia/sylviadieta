@@ -15,7 +15,7 @@ tags: [autosabotaż, jedzenie pod wpływem emocji, regulacja napięcia, redukcja
 date: 2025-06-22
 ---
 
-# Dlaczego znowu to zrobiłam?  Autosabotaż w praktyce
+# Dlaczego znowu to zrobiłam? Autosabotaż w praktyce
 
 Wyjątkowa ma 39 lat. Rodzinę. I dużą determinację. Na pierwszej wizycie powiedziała:
 
